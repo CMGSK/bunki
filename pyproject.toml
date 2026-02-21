@@ -1,0 +1,18 @@
+[project]
+name = "bunki"
+version = "0.1.0"
+description = "Isolated Python code execution API with sandboxed environments"
+requires-python = ">=3.13"
+license = "MIT"
+authors = [
+    {name = "Carlos M.", email = "carlosmgov7k@gmail.com"},
+]
+keywords = ["branching", "script", "faas", "api", "sandbox", "execution", "isolation"]
+dependencies = [
+    "fastapi>=0.129.2",
+    "uvicorn[standard]>=0.41.0",
+    "pydantic>=2.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/CMGSK/bunki.git"
